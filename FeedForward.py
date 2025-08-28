@@ -4,7 +4,7 @@ from sklearn.feature_extraction.text import CountVectorizer  # To convert text m
 from sklearn.naive_bayes import MultinomialNB  # Naive Bayes classifier for text classification
 from sklearn.metrics import accuracy_score  # To measure how accurate the model is
 
-# Custom dataset as url didn't work:
+# Example dataset - replace with url if you have one
 data = {
     'label': ['ham', 'spam', 'ham', 'spam', 'ham', 'spam', 'ham', 'ham', 'spam', 'spam',
               'ham', 'spam', 'ham', 'ham', 'spam', 'spam', 'ham', 'ham', 'spam', 'ham'],
@@ -70,4 +70,5 @@ print(f"Test accuracy: {accuracy_score(y_test, y_pred) * 100:.2f}%")
 print("Test message:", X_test.values[0])
 print("Predicted label:", y_pred[0])
 print("Actual label:", y_test.values[0])
+
 
